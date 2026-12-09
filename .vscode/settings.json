@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "*.lean": "lean4",
+        "introduction.lean": "lean4",
+        "**/introduction.lean": "lean4",
+        "C:/Users/user/Desktop/lecture/introduction.lean": "lean4"
+    },
+    "lean4.infoview.autoOpen": true,
+    "lean4.infoview.autoOpenShowsGoal": true,
+    "workbench.editor.languageDetection": false
+}
