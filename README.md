@@ -1,4 +1,6 @@
 # LEANovum
+
+> 📄 [PDF 预览与下载（GitHub Pages）](https://ziyanqin0407.github.io/LEANovum-Lecture-notes-of-Lean4/pdf.html) — 需在仓库启用 GitHub Pages 后可用。该页面直接读取 GitHub API，绕开 `raw.githubusercontent.com`。
 > *Longing for Exact Authentic Novum.*
 
 LEANovum is an independent, grassroots geek collective initiated by middle school students, spanning across different educational levels (middle school, undergraduate, and graduate). We do not engage in college application packaging, nor do we seek official elitist endorsements. We do exactly one thing: **reconstruct the underlying intuition of mathematics using Lean 4.**
